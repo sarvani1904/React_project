@@ -1,0 +1,31 @@
+.pimg{
+    height:240px;
+    width:240px;
+    object-fit: cover;
+    border-radius:10px 10px 0 0;
+}
+.pcontainer{
+    display: grid;
+    grid-template-columns: repeat(5,240px);
+    gap:30px;
+    padding:30px;
+}
+.card{
+    border-radius: 10px;
+    text-align:center;
+    width:240px;
+    background-color: blanchedalmond;
+    border: none;
+    transition-duration: 0.5s;
+}
+.contentt{
+    padding: 10px;
+    text-align:left;
+}
+.card:hover{
+    transform: translateY(5px);
+}
+.order-btn{
+    font-size: 15px;
+
+}
